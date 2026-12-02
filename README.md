@@ -2,7 +2,9 @@
 This is the respository for TME 441 Mechatronics milestone 3 
 
 Group: AB
+
 Team: 6
+
 Members: Trevor W, Dante G,Amir 
 
 Description: 
